@@ -2,6 +2,7 @@
 Student Record System using C language and a singly linked list.
 
  **1.What This Project Is**
+
 A menu-driven, console-based Student Record Management System written in C. It runs in a terminal window and lets you manage a class list of students:
 
 The C Student Record Management System is a simple console application developed using the C programming language. It is designed to maintain and organize student information through a menu-driven interface.
@@ -21,6 +22,7 @@ Roll numbers are assigned automatically, beginning with 101. The application als
 
 **3.Understanding the Main Menu**
 **Each record stores a roll number, name, and percentage. Previously saved records load automatically on startup.**
+'''text
 *********************************************************
 *              STUDENT RECORD MANAGEMENT SYSTEM         *
 *********************************************************
@@ -33,7 +35,7 @@ Roll numbers are assigned automatically, beginning with 101. The application als
 * [V] Save Records                                      *
 * [E] Exit Program                                      *
 *********************************************************
-
+'''
 **A. Adding a Student**
 The Add option is used to register a new student.
 -> The program generates the next available roll number automatically.
@@ -45,6 +47,7 @@ The Add option is used to register a new student.
 
 **B. Removing a Student**
 The Delete option provides two ways to identify a student:
+'''text
 *******************************************************
 *                 DELETE STUDENT RECORD                *
 *******************************************************
@@ -52,6 +55,7 @@ The Delete option provides two ways to identify a student:
 * [N] Delete Using Student Name                        *
 * [B] Return to Main Menu                               *
 *******************************************************
+'''
 **Delete using Roll Number**
   Enter the student's roll number. If the record exists, the program displays it and asks for confirmation before deletion.
 
@@ -63,6 +67,7 @@ The Delete option provides two ways to identify a student:
   
 **C. Updating Student Information**
 The Modify option first asks how the student should be located.
+'''text
 *******************************************************
 *                MODIFY STUDENT RECORD                 *
 *******************************************************
@@ -70,8 +75,9 @@ The Modify option first asks how the student should be located.
 * [N] Find by Student Name                             *
 * [B] Return to Main Menu                              *
 *******************************************************
-
+'''
 After finding the student, the program displays the available modification choices:
+'''text
 *******************************************************
 *               STUDENT UPDATE OPTIONS                 *
 *******************************************************
@@ -79,6 +85,7 @@ After finding the student, the program displays the available modification choic
 * [P] Change Percentage                                *
 * [B] Go Back                                          *
 *******************************************************
+'''
 The user can update either the name or percentage.
 Before applying a modification, the program asks for confirmation. Selecting N cancels the proposed change.
 **Note**: A student's roll number cannot be modified because it is assigned automatically.
@@ -89,18 +96,18 @@ The Display option presents the available student records in a structured table.
 
 Example:
 
-| Roll No | Student Name | Percentage |
-| :--     | :--          | :--        | 
-|101      | Prabhu       | 91.50%     |
+        | Roll No       | Student Name       |       Percentage |
+        | :--           | :--                | :--              | 
+        |101            | Prabhu             | 91.50%           |
  
 Total Records: 1
 
 If the linked list does not contain any student records, the program displays a message indicating that no records are available.
 
-E. Arranging Student Records
+**E. Arranging Student Records**
 
 The Sort option provides two different arrangements:
-
+'''text
 *******************************************************
 *                 SORT STUDENT RECORDS                 *
 *******************************************************
@@ -108,14 +115,14 @@ The Sort option provides two different arrangements:
 * [P] Arrange by Percentage                            *
 * [B] Return to Main Menu                              *
 *******************************************************
+'''
+**By Name:** Arranges student names alphabetically from A to Z.
 
-By Name: Arranges student names alphabetically from A to Z.
-
-By Percentage: Arranges students from the highest percentage to the lowest.
+**By Percentage:** Arranges students from the highest percentage to the lowest.
 
 The sorting operation changes only the displayed arrangement. The original linked-list order remains unchanged.
 
-F. Displaying Records in Reverse
+**F. Displaying Records in Reverse**
 
 The Reverse option displays student records in the opposite order.
 
@@ -123,9 +130,9 @@ The most recently added student appears first, followed by the earlier records.
 
 This operation is for displaying records and does not change their original stored order.
 
-5. Saving and Exiting the Application
+**5. Saving and Exiting the Application**
 
-Saving Student Information
+**Saving Student Information**
 
 The Save option stores all current student records in a text file named:
 
@@ -135,10 +142,10 @@ The program displays a success message after saving the records.
 
 Users can select this option whenever they want to save their latest changes.
 
-Exit Confirmation
+**Exit Confirmation**
 
 Before closing the application, the program provides three choices:
-
+'''text
 *******************************************************
 *                  EXIT CONFIRMATION                   *
 *******************************************************
@@ -146,17 +153,10 @@ Before closing the application, the program provides three choices:
 * [E] Exit Without Saving                              *
 * [C] Cancel and Return                                *
 *******************************************************
+'''
+| Choice         |Action                                       |
+| S              |Saves the records and closes the application.|
+| E              |Closes the application without saving recent changes.|
+| C              |Cancels the exit operation and returns to the main menu.|
 
-Choice
-
-Action
-
-S Saves the records and closes the application.
-
-E
-
-Closes the application without saving recent changes.
-
-C
-
-Cancels the exit operation and returns to the main menu.
+This gives the user control over whether the latest changes should be saved before exiting.
