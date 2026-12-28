@@ -116,9 +116,9 @@ The Display option presents the available student records in a structured table.
 
 **Example:**
 
-| Roll No | Student Name | Percentage |
-|:--------|:-------------|-----------:|
-| 101 | Prabhu | 91.50% |
+|     Roll No |     Student Name |     Percentage     |
+|    :--------|    :-------------|    -----------:    |
+|     101     |     Prabhu       |     91.50%         |
 
 **Total Records: 1**
 
